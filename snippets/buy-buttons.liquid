@@ -99,6 +99,10 @@
         </div>
       {%- endform -%}
     </product-form>
+
+    {%- if product.selected_or_first_available_variant != blank and product.selected_or_first_available_variant.available == false -%}
+      {%- render 'ananse-made-to-order' -%}
+    {%- endif -%}
   {%- else -%}
     <div class="product-form">
       <div class="product-form__buttons form">

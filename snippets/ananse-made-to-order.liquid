@@ -1,0 +1,28 @@
+{% comment %}
+  Shown on a product page when the selected variant is sold out.
+  Points customers to SHAYO's made-to-order shop on Ananse (free worldwide shipping).
+  The link goes to the brand page because not every item is listed on Ananse.
+  To change the URL or wording, edit it here, in one place.
+{% endcomment %}
+<div class="ananse-made-to-order">
+  <a
+    href="https://ananse.com/en/shayofashion"
+    class="button button--full-width button--secondary"
+    target="_blank"
+    rel="noopener"
+  >
+    Order made-to-order on Ananse
+  </a>
+  <p class="ananse-made-to-order__note caption-large">
+    Not available in your size? Check our made-to-order shop on Ananse. Free worldwide shipping, made in about 3 weeks.
+  </p>
+</div>
+<style>
+  .ananse-made-to-order {
+    margin-top: 1.2rem;
+  }
+  .ananse-made-to-order__note {
+    margin: 0.8rem 0 0;
+    opacity: 0.75;
+  }
+</style>

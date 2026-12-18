@@ -1,0 +1,49 @@
+{
+  "sections": {
+    "intro": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Made to order",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Some SHAYO pieces are made specially for you in Nigeria by our artisans. These are available through our shop on Ananse, a platform for African brands, with free shipping worldwide.</p><p>Allow about 3 weeks for your piece to be made and delivered. Looking for something ready to ship? Browse the full collection here.</p>"
+          }
+        },
+        "buttons": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop SHAYO on Ananse",
+            "button_link": "https://ananse.com/en/shayofashion",
+            "button_style_secondary": false,
+            "button_label_2": "Shop ready to ship",
+            "button_link_2": "shopify://collections/all",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "buttons"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "intro"
+  ]
+}
